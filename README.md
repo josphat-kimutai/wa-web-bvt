@@ -8,5 +8,5 @@
 - 📫 How to reach me: [https://wa.me/274703662179]
 - 😄 Fun fact: I just set up my GitHub and I'm applying for the Student Developer Pack!
 
----
+----
 *This README is a work in progress as I learn and grow!*
